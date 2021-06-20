@@ -33,7 +33,7 @@ Throws:
 ```C++
 void load_stdLibs()
 ```
-Loads the Lua standard library into the global table. Only needs to be called once per context.
+Loads the Lua standard library into the global table. Only needs to be called once per context and is typically called by the LuaContext constructor.
 
 ---
 
