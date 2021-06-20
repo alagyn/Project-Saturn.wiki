@@ -1,6 +1,6 @@
 This section covers functions related to checking datatypes on the Lua Stack.
 
-See the [LuaTypes documentation](https://github.com/alagyn/Project-Saturn/wiki/Lua)
+See the [[Lua Types|LuaTypes documentation]]
 
 These functions are synonymous with ``` lua_is***(L, index) ```
 
