@@ -1,9 +1,8 @@
 This section covers functions related to checking datatypes on the Lua Stack.
-See the [[Lua Types|LuaTypes documentation]] for more info on types.
+See the [[LuaTypes documentation|Lua Types]] for more info on types.
 
-These functions are synonymous with ``` lua_is***(L, index) ```.
- 
-See the [https://www.lua.org/manual/5.4/manual.html#lua_isboolean official Lua documentation] for more info.
+These functions are synonymous with `lua_is***(L, index)`
+See the [[official Lua documentation|https://www.lua.org/manual/5.4/manual.html#lua_isboolean]] for more info.
 
 ----
 
