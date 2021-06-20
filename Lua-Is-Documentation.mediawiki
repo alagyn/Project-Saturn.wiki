@@ -1,24 +1,25 @@
 This section covers functions related to checking datatypes on the Lua Stack.
+See the [[Lua Types|LuaTypes documentation]] for more info on types.
 
-See the [[Lua Types|LuaTypes documentation]]
-
-These functions are synonymous with ``` lua_is***(L, index) ```
-
+These functions are synonymous with ``` lua_is***(L, index) ```.
+ 
 See the [https://www.lua.org/manual/5.4/manual.html#lua_isboolean official Lua documentation] for more info.
-___
+
+----
 
 
 ```C++
 bool is<LuaType t>(int idx)
 ```
+Template Args:
+- LuaType t: The type to check for
 
 Args:
-- LuaType t: The type to check
-- int idx: the stack index to check
+- int idx: The stack index to check
 
-Return: true if the item at the index is the requested type.
-
-___
+Return:
+- True if the item at the requested index is the requested type
+----
 
 ```C++
 bool is_noneOrNil(int idx)
@@ -26,4 +27,5 @@ bool is_noneOrNil(int idx)
 Args:
 - int idx: the stack index to check
 
-Return: true if the item at the index is of type None or the index is invalid (i.e., has no type)
+Return: 
+- True if the item at the index is of type None or the index is invalid (i.e., has no type)
