@@ -11,16 +11,18 @@ ___
 
 Unless otherwise specified, stack indices are relative, i.e., 0 is the bottom and -1 is the top.
 
-The API is split into six parts:
+The API is split into parts by common functionality:
 
-[Lua Get](https://github.com/alagyn/Project-Saturn/wiki/Lua-Get-Documentation)
+[[Lua Load|Lua Load Documentation]]
 
-[Lua Set]()
+[[Lua Get|Lua Get Documentation]]
 
-[Lua To]()
+[[Lua Set|Lua Set Documentation]]
 
-[Lua Is]()
+[[Lua To|Lua To Documentation]]
 
-[Lua Stack]()
+[[Lua Is|Lua Is Documentation]]
 
-[Misc]()
+[[Lua Stack|Lua Stack Documentation]]
+
+[[Lua Misc|Lua Misc Documentation]]
