@@ -28,3 +28,12 @@ Args:
 
 Return: 
 - True if the item at the index is of type None or the index is invalid (i.e., has no type)
+
+```C++
+bool is_yieldable(LuaThread t)
+```
+Args:
+- LuaThread t: the thread to check
+
+Return: 
+- True if the passed thread/coroutine is yieldable
