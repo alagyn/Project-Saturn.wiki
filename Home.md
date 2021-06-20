@@ -25,9 +25,9 @@ Unless otherwise specified, stack indices are relative, i.e., 0 is the bottom an
 #### The API is split into parts by common functionality:
 _ | _ | _
 --- | --- | ---
-[[Lua Load\|Lua Load Documentation]] | [[Lua Types\|Lua Types]] | [[Lua Get\|Lua Get Documentation]]
-[[Lua Set\|Lua Set Documentation]] | [[Lua To\|Lua To Documentation]] | [[Lua Is\|Lua Is Documentation]]
-[[Lua Stack\|Lua Stack Documentation]] | [[Lua Misc\|Lua Misc Documentation]] |
+[[Lua Load\|Lua Load Documentation]] | [[Lua Types\|Lua Types]] | TODO [[Lua Get\|Lua Get Documentation]]
+[[Lua Set\|Lua Set Documentation]] | [[Lua To\|Lua To Documentation]] | TODO [[Lua Is\|Lua Is Documentation]]
+TODO [[Lua Stack\|Lua Stack Documentation]] | TODO [[Lua Misc\|Lua Misc Documentation]] |
 
 ## Examples
 TODO
