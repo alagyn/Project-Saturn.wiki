@@ -24,12 +24,21 @@ Unless otherwise specified, stack indices are relative, i.e., 0 is the bottom an
 
 ---
 
-#### The API is split into parts by common functionality:
-_ | _ | _
---- | --- | ---
-[[Lua Load\|Lua Load Documentation]] | [[Lua Types\|Lua Types]] | TODO [[Lua Get\|Lua Get Documentation]]
-[[Lua Set\|Lua Set Documentation]] | [[Lua To\|Lua To Documentation]] | TODO [[Lua Is\|Lua Is Documentation]]
-TODO [[Lua Stack\|Lua Stack Documentation]] | TODO [[Lua Misc\|Lua Misc Documentation]] |
+### The API is split into parts by common functionality:
+[[Lua Types|Lua Types]] - The datatypes Saturn uses  
+[[Lua Load|Lua Load Documentation]] - Loading Scripts  
+TODO [[Lua Misc|Lua Misc Documentation]] -- Misc Lua Functions  
+
+##### Stack Access
+TODO [[Lua Stack|Lua Stack Documentation]] - Misc Stack Functions  
+TODO [[Lua Push|Lua Push Documentation]] - Pushing Items  
+TODO [[Lua To|Lua To Documentation]] - Retrieving Items  
+TODO [[Lua Is|Lua Is Documentation]] - Checking Datatypes  
+
+##### Table Access
+[[Lua Set|Lua Set Documentation]] - Setting Table Entries  
+TODO [[Lua Get|Lua Get Documentation]] - Getting Table Entries  
+
 
 ## Examples
 TODO
