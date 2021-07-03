@@ -22,7 +22,7 @@ There are ten datatypes defined in Lua and Saturn.
 - A string, hopefully without knots
 
 **Function**
-- A single function.
+- A single function. **This type is returned for both C++ and Lua functions**
 
 **Table**
 - A single table. Lua's name for objects.
