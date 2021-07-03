@@ -1,10 +1,11 @@
-This section covers functions related to checking datatypes on the Lua Stack.
+This section covers functions related to checking datatypes on the Lua Stack.  
 See the [[LuaTypes documentation|Lua Types]] for more info on types.
 
 Those of you with experience with the Lua API may be looking for the convenience functions such as
 [[lua_isboolean|https://www.lua.org/manual/5.4/manual.html#lua_isboolean]]. However, the majority of these were simply macros
-of ```lua_type(L, idx) == [InsertTypeHere]``` and therefore they will not be included in Saturn. The canonical way to check most
-types is ```ctx.type(idx) == LuaType::Type```. However, there are a few exceptions that have specific functions and are defined here.
+of ```lua_type(L, idx) == [InsertTypeHere]``` and therefore they will not be included in Saturn.
+
+The canonical way to check for any type defined in [[the types documentation|Lua Types]] is ```ctx.type(idx) == LuaType::Type```. However, there are a few exceptions that have specific functions and are defined here.
 
 #### Contents
 [type](#type)  
@@ -17,7 +18,7 @@ types is ```ctx.type(idx) == LuaType::Type```. However, there are a few exceptio
 [is_yieldable](#is_yieldable)  
 
 ----
-##### type
+#### type
 ```C++
 LuaType type(int idx)
 ```
@@ -31,7 +32,7 @@ Return:
 - The type of the item at the index
 
 ----
-##### is_cFunc
+#### is_cFunc
 ```C++
 bool is_cFunc(int idx)
 ```
@@ -47,7 +48,7 @@ Return:
 - True if the item at the index is a function that was defined in C++
 
 ---
-##### is_int
+#### is_int
 ```C++
 bool is_int(int idx)
 ```
@@ -62,7 +63,7 @@ Return:
 - True if the item at the index is an integer
 
 ----
-##### is_num
+#### is_num
 ```C++
 bool is_num(int idx)
 ```
@@ -76,7 +77,7 @@ Return:
 - True if the item at the index is usable as a number
 
 ----
-##### is_str
+#### is_str
 ```C++
 bool is_str(int idx)
 ```
@@ -90,7 +91,7 @@ Return:
 - True if the item at the index is usable as a string
 
 ----
-##### is_userdata
+#### is_userdata
 ```C++
 bool is_userdata(int idx)
 ```
@@ -104,7 +105,7 @@ Return:
 - True if the item at the index is userdata
 
 ----
-##### is_noneOrNil
+#### is_noneOrNil
 ```C++
 bool is_noneOrNil(int idx)
 ```
@@ -118,7 +119,7 @@ Return:
 - True if the item at the index is of type None or the index is invalid (i.e., of type Nil)
 
 ----
-##### is_yieldable
+#### is_yieldable
 ```C++
 static bool is_yieldable(LuaThread t)
 ```
