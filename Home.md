@@ -33,7 +33,7 @@ TODO [[Lua Misc|Lua Misc Documentation]] -- Misc Lua Functions
 TODO [[Lua Stack|Lua Stack Documentation]] - Misc Stack Functions  
 TODO [[Lua Push|Lua Push Documentation]] - Pushing Items  
 TODO [[Lua To|Lua To Documentation]] - Retrieving Items  
-TODO [[Lua Is|Lua Is Documentation]] - Checking Datatypes  
+[[Lua Is|Lua Is Documentation]] - Checking Datatypes  
 
 ##### Table Access
 [[Lua Set|Lua Set Documentation]] - Setting Table Entries  
