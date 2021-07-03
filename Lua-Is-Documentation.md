@@ -4,7 +4,7 @@ See the [[LuaTypes documentation|Lua Types]] for more info on types.
 Those of you with experience with the Lua API may be looking for the convenience functions such as
 [[lua_isboolean|https://www.lua.org/manual/5.4/manual.html#lua_isboolean]]. However, the majority of these were simply macros
 of ```lua_type(L, idx) == [InsertTypeHere]``` and therefore they will not be included in Saturn. The canonical way to check most
-types is ```ctx.type(idx) == LuaType::Type```. However, there are a few exceptions that have specific functions that are defined here.
+types is ```ctx.type(idx) == LuaType::Type```. However, there are a few exceptions that have specific functions and are defined here.
 
 #### Contents
 [type](#type)  
