@@ -123,6 +123,8 @@ Return:
 ```C++
 static bool is_yieldable(LuaThread t)
 ```
+Checks if the passed thread/coroutine is able to yield.
+
 Args:
 - LuaThread t: the thread to check
 
