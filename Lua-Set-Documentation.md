@@ -5,7 +5,8 @@ This section covers functions related to updating values in tables.
 ```C++
 void set_global(const std::string& name)
 ```
-Pops a value off the stack and sets it to the value of the requested global variable. [[lua_setglobal|https://www.lua.org/manual/5.4/manual.html#lua_setglobal]]
+Pops a value off the stack and sets it to the value of the requested global variable.  
+[[lua_setglobal|https://www.lua.org/manual/5.4/manual.html#lua_setglobal]]
 
 Args:
 - string name: The global variable's name
@@ -18,7 +19,7 @@ Stack:
 ```C++
 void set(int tableIdx, LuaInt idx)
 ```
-Pops a value off the stack and puts it in the requested table at the requested index.
+Pops a value off the stack and puts it in the requested table at the requested index.  
 [[lua_seti|https://www.lua.org/manual/5.4/manual.html#lua_seti]]
 
 Args:
@@ -33,7 +34,8 @@ Stack:
 ```C++
 void set(int tableIdx, const std::string& key)
 ```
-Pops a value off the stack and puts it in the requested table at the requested key. [[lua_setfield|https://www.lua.org/manual/5.4/manual.html#lua_setfield]]
+Pops a value off the stack and puts it in the requested table at the requested key.  
+[[lua_setfield|https://www.lua.org/manual/5.4/manual.html#lua_setfield]]
 
 Args:
 - int tableIdx: The index of the table
@@ -47,7 +49,7 @@ Stack:
 ```C++
 void set(int tableIdx)
 ```
-Pops two items off the stack and places the entry into the requested table.
+Pops two items off the stack and places the entry into the requested table.  
 [[lua_settable|https://www.lua.org/manual/5.4/manual.html#lua_settable]]
 
 Args:
@@ -62,7 +64,8 @@ Stack:
 ```C++
 void set_raw(int tableIdx, LuaInt idx)
 ```
-Pops a value off the stack and puts it in the requested table at the requested index. Similar to ``` set(tableIdx, idx) ``` but does not use metamethods.
+Pops a value off the stack and puts it in the requested table at the requested index.
+Similar to ``` set(tableIdx, idx) ``` but does not use metamethods.  
 [[lua_rawseti|https://www.lua.org/manual/5.4/manual.html#lua_rawseti]]
 
 Args:
@@ -77,7 +80,7 @@ Stack:
 ```C++
 void set_raw(int tableIdx)
 ```
-Pops two items off the stack and places the entry into the requested table. Similar to ``` set(tableIdx) ``` but does not use metamethods.
+Pops two items off the stack and places the entry into the requested table. Similar to ``` set(tableIdx) ``` but does not use metamethods.  
 [[lua_rawset|https://www.lua.org/manual/5.4/manual.html#lua_rawset]]
 
 Args:
@@ -92,7 +95,7 @@ Stack:
 ```C++
 void set_raw(int tableIdx, const void* p)
 ```
-Pops a value off the stack and puts it in the requested table using the passed pointer as an *index*. Does not use metamethods.
+Pops a value off the stack and puts it in the requested table using the passed pointer as an *index*. Does not use metamethods.  
 [[lua_rawsetp|https://www.lua.org/manual/5.4/manual.html#lua_rawsetp]]
 
 Args:
@@ -107,7 +110,7 @@ Stack:
 ```C++
 void set_metatable(int tableIdx)
 ```
-Pops a table off the stack and sets it as the metatable in the requested table.
+Pops a table off the stack and sets it as the metatable in the requested table.  
 [[lua_setmetatable|https://www.lua.org/manual/5.4/manual.html#lua_setmetatable]]
 
 Args:
@@ -121,7 +124,7 @@ Stack:
 ```C++
 bool set_iUserVal(int udIdx, int n)
 ```
-Pops a value off the stack and sets it as the n-th value in the requested full userdata.
+Pops a value off the stack and sets it as the n-th value in the requested full userdata.  
 [[lua_setiuservalue|https://www.lua.org/manual/5.4/manual.html#lua_setiuservalue]]
 
 Args:
