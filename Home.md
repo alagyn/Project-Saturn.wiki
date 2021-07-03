@@ -18,6 +18,8 @@ so please refer to the official documentation to learn more.
 Section 4 of the manual covers the C/C++ embedding API\
 The other sections cover the Lua language and it's standard library
 
+Most functions will have a link to the original Lua API function that it is wrapping for more info.
+
 Unless otherwise specified, stack indices are relative, i.e., 0 is the bottom and -1 is the top.
 
 ---
