@@ -74,7 +74,21 @@ Args:
 
 ---
 #### push function
-TODO
+```C++
+void push(LuaCFunc f, int upValues = 0)
+```
+Pushes a new function to the stack. If upValues is greater than zero, also pops as many upValues from the stack
+[[lua_pushcfunction|https://www.lua.org/manual/5.4/manual.html#lua_pushcfunction]]
+[[lua_pushcclosure|https://www.lua.org/manual/5.4/manual.html#lua_pushcclosure]]  
+
+Args:
+- LuaCFunc f: The function to push
+- int upValues: The number of up values to associate with this function, between 0 and 255
+
+Stack:
+- (-upValues): UpValue 0
+- (-upValues + 1): UpValue 1
+- (-upValues + n): UpValue n
 
 ---
 #### push pointer
