@@ -47,7 +47,7 @@ Args:
 ```C++
 void push(const std::string& s)
 ```
-[[lua_pushstring|https://www.lua.org/manual/5.4/manual.html#lua_pushstring]]
+[[lua_pushstring|https://www.lua.org/manual/5.4/manual.html#lua_pushstring]]  
 
 Args:
 - string s: The string to push.
@@ -57,7 +57,7 @@ Args:
 ```C++
 void push(const char* s)
 ```
-[[lua_pushstring|https://www.lua.org/manual/5.4/manual.html#lua_pushstring]]
+[[lua_pushstring|https://www.lua.org/manual/5.4/manual.html#lua_pushstring]]  
 
 Args:
 - char* s: The null-terminated C string to push.
@@ -67,7 +67,8 @@ Args:
 ```C++
 void push(const char* s, size_t len)
 ```
-[[lua_pushlstring|https://www.lua.org/manual/5.4/manual.html#lua_pushlstring]]
+[[lua_pushlstring|https://www.lua.org/manual/5.4/manual.html#lua_pushlstring]]  
+
 Args:
 - char* s: The C string to push, can contain embedded zeros
 - size_t len: The length of the C string being pushed.
@@ -77,8 +78,8 @@ Args:
 ```C++
 void push(LuaCFunc f, int upValues = 0)
 ```
-Pushes a new function to the stack. If upValues is greater than zero, also pops as many upValues from the stack
-[[lua_pushcfunction|https://www.lua.org/manual/5.4/manual.html#lua_pushcfunction]]
+Pushes a new function to the stack. If upValues is greater than zero, also pops as many upValues from the stack  
+[[lua_pushcfunction|https://www.lua.org/manual/5.4/manual.html#lua_pushcfunction]]  
 [[lua_pushcclosure|https://www.lua.org/manual/5.4/manual.html#lua_pushcclosure]]  
 
 Args:
