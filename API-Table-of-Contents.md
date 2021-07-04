@@ -24,7 +24,7 @@ TODO [[Lua Misc|Lua Misc Documentation]] -- Misc Lua Functions
 
 ##### Stack Access
 TODO [[Lua Stack|Lua Stack Documentation]] - Misc Stack Functions  
-TODO [[Lua Push|Lua Push Documentation]] - Pushing Items  
+[[Lua Push|Lua Push Documentation]] - Pushing Items  
 TODO [[Lua To|Lua To Documentation]] - Retrieving Items  
 [[Lua Is|Lua Is Documentation]] - Checking Datatypes  
 
