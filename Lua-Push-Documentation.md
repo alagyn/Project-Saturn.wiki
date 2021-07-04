@@ -99,7 +99,7 @@ Pushes a Nil to the stack
 ```C++
 void push_globalTable()
 ```
-Pushes the global table onto the stack
+Pushes the global table onto the stack  
 [[lua_pushglobaltable|https://www.lua.org/manual/5.4/manual.html#lua_pushglobaltable]]
 
 ---
