@@ -4,8 +4,7 @@ See [[Lua Manual section 2.1|https://www.lua.org/manual/5.4/manual.html#2.1]] fo
 
 ---
 
-There are ten datatypes defined in Lua and Saturn.
-
+### There are ten datatypes defined in Lua. Saturn defines these in an enum named LuaType.  
 **Nil** - Synonymous with null, and other such types.  
 **None** - Not a true datatype, typically reserved for when a stack index is invalid.  
 **Bool** - A single boolean value.  
@@ -17,6 +16,10 @@ There are ten datatypes defined in Lua and Saturn.
 **Pointer** - In Lua's terminology, a "light userdata" which is simply a C pointer.  
 **Thread** - A single thread of execution.  
 
-
+### There are only a few datatypes that you will actually be touching in C++:  
+**LuaNum**: Typically a ```double```  
+**LuaInt**: Typically a ```long long```  
+**LuaUInt**: Typically an ```unsigned long long```  
+**LuaCFunc**: A C++ function pointer that Lua can call, defined as ```int (*)(lua_State*)```
 
 
