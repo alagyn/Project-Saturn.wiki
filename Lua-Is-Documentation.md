@@ -109,7 +109,7 @@ Return:
 ```C++
 bool is_noneOrNil(int idx)
 ```
-Checks if the specified index is either of type None, or if the index is invalid (with pseudo-type Nil).  
+Checks if the specified index is either of type Nil, or if the index is invalid (with pseudo-type None).  
 [[lua_isnoneornil|https://www.lua.org/manual/5.4/manual.html#lua_isnoneornil]]
 
 Args:
