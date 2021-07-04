@@ -1,7 +1,18 @@
 This section covers functions related to updating values in tables.
 
----
+#### Contents
+[set_global](#set_global)  
+[set index](#set-index)  
+[set key](#set-key)  
+[set table](#set-table)  
+[set raw index](#set-raw-index)  
+[set raw table](#set-raw-table)  
+[set raw pointer](#set-raw-pointer)  
+[set_metatable](#set_metatable)  
+[set_iUserVal](#set_iUserVal)  
 
+---
+#### set_global
 ```C++
 void set_global(const std::string& name)
 ```
@@ -15,7 +26,7 @@ Stack:
 - (-1): Value
 
 ---
-
+#### set index
 ```C++
 void set(int tableIdx, LuaInt idx)
 ```
@@ -30,7 +41,7 @@ Stack:
 - (-1): Value
 
 ---
-
+#### set key
 ```C++
 void set(int tableIdx, const std::string& key)
 ```
@@ -45,7 +56,7 @@ Stack:
 - (-1): Value
 
 ---
-
+#### set table
 ```C++
 void set(int tableIdx)
 ```
@@ -60,7 +71,7 @@ Stack:
 - (-2): Key
 
 ---
-
+#### set raw index
 ```C++
 void set_raw(int tableIdx, LuaInt idx)
 ```
@@ -76,7 +87,7 @@ Stack:
 - (-1): Value
 
 ---
-
+#### set raw table
 ```C++
 void set_raw(int tableIdx)
 ```
@@ -91,7 +102,7 @@ Stack:
 - (-2): Key
 
 ---
-
+#### set raw pointer
 ```C++
 void set_raw(int tableIdx, const void* p)
 ```
@@ -106,7 +117,7 @@ Stack:
 - (-1): Value
 
 ---
-
+#### set_metatable
 ```C++
 void set_metatable(int tableIdx)
 ```
@@ -120,7 +131,7 @@ Stack:
 - (-1): The new metatable
 
 ---
-
+#### set_iUserVal
 ```C++
 bool set_iUserVal(int udIdx, int n)
 ```
